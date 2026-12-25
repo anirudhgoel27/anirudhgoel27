@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200">
+<title>Public code by language, measured in bytes</title>
+<rect x=".5" y=".5" width="339" height="199" rx="6" fill="#0d1117" stroke="#30363d"/>
+<g font-family="Arial,sans-serif">
+<text x="23" y="38" fill="#5997ff" font-size="19">Languages by code size</text>
+<circle cx="252" cy="116" r="51" fill="none" stroke="#5797d2" stroke-width="20" stroke-dasharray="222.3763136829528 321" stroke-dashoffset="0" transform="rotate(-90 252 116)"/>
+<rect x="23" y="65" width="10" height="10" rx="2" fill="#5797d2"/>
+<text x="40" y="75" font-size="13" fill="#c9d1d9">Python</text>
+<text x="168" y="75" text-anchor="end" font-size="13" fill="#c9d1d9">69.4%</text>
+<circle cx="252" cy="116" r="51" fill="none" stroke="#f78154" stroke-width="20" stroke-dasharray="82.83308013659381 321" stroke-dashoffset="-222.3763136829528" transform="rotate(-90 252 116)"/>
+<rect x="23" y="94" width="10" height="10" rx="2" fill="#f78154"/>
+<text x="40" y="104" font-size="13" fill="#c9d1d9">HTML</text>
+<text x="168" y="104" text-anchor="end" font-size="13" fill="#c9d1d9">25.8%</text>
+<circle cx="252" cy="116" r="51" fill="none" stroke="#f3d65c" stroke-width="20" stroke-dasharray="12.750863731112178 321" stroke-dashoffset="-305.2093938195466" transform="rotate(-90 252 116)"/>
+<rect x="23" y="123" width="10" height="10" rx="2" fill="#f3d65c"/>
+<text x="40" y="133" font-size="13" fill="#c9d1d9">JavaScript</text>
+<text x="168" y="133" text-anchor="end" font-size="13" fill="#c9d1d9">4.0%</text>
+<circle cx="252" cy="116" r="51" fill="none" stroke="#ba91ff" stroke-width="20" stroke-dasharray="2.482192449341212 321" stroke-dashoffset="-317.96025755065875" transform="rotate(-90 252 116)"/>
+<rect x="23" y="152" width="10" height="10" rx="2" fill="#ba91ff"/>
+<text x="40" y="162" font-size="13" fill="#c9d1d9">CSS</text>
+<text x="168" y="162" text-anchor="end" font-size="13" fill="#c9d1d9">0.8%</text>
+</g></svg>
