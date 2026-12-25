@@ -26,10 +26,6 @@ I’m interested in how software explains its decisions. In SkillBridge, for exa
 **Data science and machine learning**  
 [![NumPy](https://img.shields.io/badge/NumPy-265880?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org) [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org) [![Matplotlib](https://img.shields.io/badge/Matplotlib-276584?style=flat-square&logo=python&logoColor=white)](https://matplotlib.org) [![Scikit-learn](https://img.shields.io/badge/Scikit-learn-A65408?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
 
-## 🏅 Certification
-
-**The Joy of Computing Using Python** · NPTEL · Elite
-
 ## 📊 GitHub activity
 
 <p align="center">
