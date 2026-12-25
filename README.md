@@ -30,7 +30,7 @@ I’m interested in how software explains its decisions. In SkillBridge, for exa
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anirudhgoel27&amp;theme=github_dark" alt="Public GitHub statistics" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anirudhgoel27&amp;theme=github_dark" alt="Repositories by language" />
+  <img width="49%" src="./languages.svg" alt="Public code by size in bytes: Python, HTML, JavaScript and CSS" />
 </p>
 <p align="center">
   <img width="68%" src="https://streak-stats.demolab.com/?user=anirudhgoel27&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
